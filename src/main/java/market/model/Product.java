@@ -1,10 +1,6 @@
 package market.model;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 @Entity
 public class Product {
@@ -24,6 +20,9 @@ public class Product {
 
     @Column
     private int stock;
+
+    @ManyToOne
+    private Category category;
 
     public long getId() {
         return id;
@@ -65,5 +64,11 @@ public class Product {
         this.stock = stock;
     }
 
+    public Category getCategory() {
+        return category;
+    }
 
+    public void setCategory(Category category) {
+        this.category = category;
+    }
 }

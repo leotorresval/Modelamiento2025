@@ -27,6 +27,9 @@ public class ProductService {
     public void deleteProductById(Long id){
         productRepository.deleteById(id);
     }
+    public void delete(){
+        productRepository.deleteAll();
+    }
     public Optional<Product> findProductById(Long id){
         return productRepository.findById(id);
     }
