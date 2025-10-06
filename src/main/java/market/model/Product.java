@@ -22,6 +22,7 @@ public class Product {
     private int stock;
 
     @ManyToOne
+    @JoinColumn(name = "id_category")
     private Category category;
 
     public long getId() {

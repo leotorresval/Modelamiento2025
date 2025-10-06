@@ -15,7 +15,7 @@ public class Category {
     @Column
     private String description;
 
-    @OneToMany
+    @OneToMany(mappedBy = "category")
     private List<Product> productList;
 
     public Long getId() {
